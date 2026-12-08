@@ -1,0 +1,7 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.log
+# Binary assets are stored as binaries.tar.gz.b64 (restored in CI)
